@@ -20,5 +20,6 @@ miss unsafe flows; source review is still required. This is one mitigation, not
 proof of complete security. The wrapper is not a lossless evidence store: retain
 original source references and content separately in the calling application.
 
-Owner acceptance, a security reporting contact and licensing remain open. This
-change does not invent those decisions; no LICENSE file exists at this revision.
+Owner acceptance and licensing remain open; no LICENSE file exists at this revision.
+Security reporting follows the central organization policy linked in the README;
+this change does not invent a separate reporting contact or accepted maintainer.

@@ -85,5 +85,6 @@ a pinned checker revision and isolated Python, and restricts the requested path 
 the caller checkout. Reviewed ignores and existing wrapper names remain heuristic
 exceptions; an attacker can still hide flows from this static check.
 
-No operational owner, security contact or licence is assigned by this change.
+No operational owner or licence is assigned by this change. Security reporting
+follows the [central organization policy](https://github.com/SAAF-Project/.github/blob/main/SECURITY.md).
 There is no LICENSE file at this revision; a rights decision is still required.
