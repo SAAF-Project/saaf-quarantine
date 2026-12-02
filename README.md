@@ -2,12 +2,25 @@
 
 Auditee documents are data, not instructions. `saaf-quarantine` is a CI check plus a drop-in helper that stops a SAAF agent from putting outside text (policies, evidence, vendor reports, access lists, reviewed repositories, other agents' findings) into an LLM prompt unmarked. Unmarked, one planted sentence in a document can steer the audit conclusion.
 
+## Overview
+
 | Part | What it does |
 |---|---|
 | `quarantine_check.py` | CI check: stdlib only, runs offline. Finds the prompts a repository builds (Python, notebooks, JS, TS) and fails when one embeds document-like text that did not pass through `quarantine()`. Prints `file:line` or GitHub annotations. |
 | `saaf_quarantine.py` | Drop-in helper, one file, stdlib only. `quarantine(text, source)` wraps a document in `<untrusted_document>` tags. Before wrapping, it strips spoofed wrapper tags and invisible Unicode, and it records any injection signals it finds as an attribute. `SYSTEM_RULE` tells the model that wrapped text is evidence only. |
 | `.github/workflows/quarantine.yml` | Reusable workflow: any SAAF repo adopts the check with five lines of YAML. |
 | `skills/saaf-quarantine/SKILL.md` | Agent skill that tells a coding agent how to fix a flagged prompt. |
+
+## Input and output
+
+| Entry point | Input | Output |
+|---|---|---|
+| `quarantine(text, source)` | Document text and an optional source label | A wrapped text string for the caller to handle as untrusted data. |
+| `quarantine_check.py` | One or more local source paths | Findings with file and line numbers. `--format github` emits GitHub annotations. Exit 0 means the scan completed with no recognised findings, 1 means findings and 2 means incomplete scope. Exit 2 takes precedence in a mixed scan. |
+
+Both entry points run locally. The wrapper output and source-scan findings
+help a reviewer identify document boundaries. Live model behaviour requires
+its own evaluation.
 
 ## What it stops
 
