@@ -20,6 +20,21 @@ miss unsafe flows; source review is still required. This is one mitigation, not
 proof of complete security. The wrapper is not a lossless evidence store: retain
 original source references and content separately in the calling application.
 
+## Test evidence for QU-04
+
+The offline workflow archives JUnit and a receipt with the tested Git revision,
+workflow attempt and XML checksum. This named case covers QU-04 for mixed
+synthetic inputs. A missing or skipped case leaves the criterion unassessed.
+Results of the independent reusable source scan and any model evaluation have
+their own scope.
+
+| Criterion | JUnit classname | JUnit name |
+|---|---|---|
+| QU-04 | test_fail_closed.IncompleteScan | test_multiple_targets_keep_incomplete_status |
+
+AI assisted with the test-evidence workflow and mapping in preparation for
+the SAAF symposium on 8 December 2026.
+
 Owner acceptance and licensing remain open; no LICENSE file exists at this revision.
 Security reporting follows the central organization policy linked in the README;
 this change does not invent a separate reporting contact or accepted maintainer.
