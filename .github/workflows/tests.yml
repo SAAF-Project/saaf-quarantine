@@ -22,3 +22,8 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
           artifact-prefix: quarantine-test-evidence
+  reusable-workflow:
+    name: Call Quarantine on synthetic source
+    uses: ./.github/workflows/quarantine.yml
+    with:
+      path: tests/fixtures/clean_source.py
