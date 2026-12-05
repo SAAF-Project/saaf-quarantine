@@ -98,6 +98,8 @@ a pinned checker revision and isolated Python, and restricts the requested path 
 the caller checkout. Reviewed ignores and existing wrapper names remain heuristic
 exceptions; an attacker can still hide flows from this static check.
 
-No operational owner or licence is assigned by this change. Security reporting
+The operational owner remains open. Security reporting
 follows the [central organization policy](https://github.com/SAAF-Project/.github/blob/main/SECURITY.md).
-There is no LICENSE file at this revision; a rights decision is still required.
+[MIT applies to three specified contribution versions](LICENSES/Mathijs-contributions-MIT.md).
+Licensing for the original implementation and the rest of the repository
+remains open.
