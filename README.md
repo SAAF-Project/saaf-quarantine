@@ -100,6 +100,6 @@ exceptions; an attacker can still hide flows from this static check.
 
 The operational owner remains open. Security reporting
 follows the [central organization policy](https://github.com/SAAF-Project/.github/blob/main/SECURITY.md).
-[MIT applies to three specified contributions](LICENSE). See the [original file versions](LICENSES/Mathijs-contributions-MIT.md).
+The [MIT licence](LICENSE) covers [three specified file versions only](NOTICE.md). See the [original file versions](LICENSES/Mathijs-contributions-MIT.md).
 Licensing for the original implementation and the rest of the repository
 remains open.
