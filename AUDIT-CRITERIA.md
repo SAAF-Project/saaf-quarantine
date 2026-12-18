@@ -35,6 +35,6 @@ their own scope.
 AI assisted with the test-evidence workflow and mapping in preparation for
 the SAAF symposium on 8 December 2026.
 
-Owner acceptance and licensing remain open; no LICENSE file exists at this revision.
+See [LICENSE](LICENSE) for the scope of the MIT grant. Owner acceptance and other rights remain open.
 Security reporting follows the central organization policy linked in the README;
 this change does not invent a separate reporting contact or accepted maintainer.
